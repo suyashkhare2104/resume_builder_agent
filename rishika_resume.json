@@ -1,0 +1,110 @@
+{
+    "name": "Rishika Nema",
+    "title": "Visual Designer",
+    "contact": {
+      "phone": "+91 9584 970 102",
+      "email": "rishikanema1998@gmail.com",
+      "location": "Bhopal, MP"
+    },
+    "summary": "Multidisciplinary Visual Designer with 5+ years of experience in graphic design, media development, branding, and e-learning content. Proven expertise in developing UI assets, screencasts, and digital media for government bodies, startups, and global organizations. Skilled in translating complex ideas into engaging visuals across platforms.",
+    "experience": [
+      {
+        "role": "Media Developer",
+        "company": "Avalara Technologies",
+        "duration": "09/2023 - Present",
+        "location": "Pune - Remote",
+        "description": [
+          "Designed and produced 1,000+ graphics and 100+ screencast videos for Avalara University.",
+          "Developed YouTube, NPS, and LMS analytics dashboards.",
+          "Revamped LMS UI during migration from Skilljar to WorkRamp.",
+          "Created executive decks and training modules using Articulate 360.",
+          "Designed gamified learning experiences used by 800+ employees."
+        ]
+      },
+      {
+        "role": "Senior Designer",
+        "company": "SF Consultant",
+        "duration": "10/2020 - 08/2023",
+        "location": "Bhopal & Delhi",
+        "description": [
+          "Designed layouts for NCHHD’s quarterly magazine.",
+          "Created proposal decks for Ministry projects.",
+          "Led rebranding of NCHHD including logo redesign.",
+          "Conducted workshops impacting 1,000+ participants.",
+          "Managed campaigns achieving 10M+ reach."
+        ]
+      },
+      {
+        "role": "Design Consultant",
+        "company": "Commerce Sense LLP",
+        "duration": "07/2019 - 10/2020",
+        "location": "Bhopal",
+        "description": [
+          "Designed coffee table books for Indian Army and NITI Aayog.",
+          "Led branding and product development.",
+          "Managed social media design for 20+ clients.",
+          "Worked on packaging and print media."
+        ]
+      },
+      {
+        "role": "Freelance Designer",
+        "company": "InfoEdge",
+        "duration": "03/2022 - 05/2023",
+        "location": "Remote",
+        "description": [
+          "Created 50+ Google Web Stories.",
+          "Designed mobile-optimized carousel stories.",
+          "Developed infographics for Shiksha and NaukriLearning."
+        ]
+      }
+    ],
+    "achievements": [
+      "Delivered 5+ seminars on Branding and Packaging at NCHHD.",
+      "Best Graduation Project Award at NIFT Bhopal (2019)."
+    ],
+    "education": [
+      {
+        "degree": "Bachelor in Design (Textile Design)",
+        "institution": "National Institute of Fashion Technology",
+        "duration": "2015 - 2019",
+        "location": "Bhopal"
+      },
+      {
+        "degree": "Intermediate",
+        "institution": "School for Excellence",
+        "duration": "2013 - 2015",
+        "location": "Bhopal"
+      },
+      {
+        "degree": "Matriculation",
+        "institution": "Bonnie Foi Co. - Ed School",
+        "duration": "2011 - 2013",
+        "location": "Bhopal"
+      }
+    ],
+    "skills": {
+      "tools": [
+        "Adobe Illustrator", "Adobe Photoshop", "Adobe Premiere Pro",
+        "Articulate 360", "Office 365", "Skilljar", "Workramp",
+        "Google Analytics", "Qualtrics", "Jira", "Confluence",
+        "Canva", "Adobe InDesign", "Figma", "Highspot", "Frame.io"
+      ],
+      "design": [
+        "Graphic Design", "Customer Training", "Analytics", "E-Learning",
+        "Branding", "Product Strategy", "UI", "Social Media",
+        "Video Editing", "Research", "Infographics",
+        "Project Management", "Client Collaboration",
+        "Design Thinking", "Logo Design", "Typography",
+        "Print Media", "Packaging"
+      ],
+      "soft": [
+        "Cross-Functional Collaboration", "Empathy",
+        "Adaptability", "Communication",
+        "Time Management", "Leadership"
+      ]
+    },
+    "links": {
+      "behance": "https://www.behance.net/rishikaneme8af",
+      "linkedin": "https://www.linkedin.com/in/rishikanema/"
+    }
+  }
